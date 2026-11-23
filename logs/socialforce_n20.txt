@@ -1,0 +1,1273 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+2026-11-22 15:43:14, INFO: robot FOV 2.000000
+2026-11-22 15:43:14, INFO: humans FOV 2.000000
+2026-11-22 15:43:14, INFO: Create other envs with new settings
+trained_models/SF/checkpoints/05207.pt
+2026-11-22 15:43:14, INFO: human number: 20
+2026-11-22 15:43:14, INFO: Randomize human's radius and preferred speed
+2026-11-22 15:43:14, INFO: Circle width: 8.485281374238571
+2026-11-22 15:43:14, INFO: robot FOV 6.283185
+2026-11-22 15:43:14, INFO: humans FOV 6.283185
+<Monitor<CrowdSimPredRealGST instance>>
+No ghost version.
+new gst
+new st model
+LOADED MODEL
+device:  cuda:0
+
+
+Reward=tensor([-6.3849])
+Episode 0 ends in 30
+Collision
+current SR: 0.0; current CR: 1.0
+
+Reward=tensor([7.6490])
+Episode 1 ends in 197
+Time out
+current SR: 0.0; current CR: 0.5
+
+Reward=tensor([11.0753])
+Episode 2 ends in 197
+Time out
+current SR: 0.0; current CR: 0.3333333333333333
+
+Reward=tensor([14.2210])
+Episode 3 ends in 197
+Time out
+current SR: 0.0; current CR: 0.25
+
+Reward=tensor([34.2421])
+Episode 4 ends in 173
+Success
+current SR: 0.2; current CR: 0.2
+
+Reward=tensor([-8.8507])
+Episode 5 ends in 34
+Collision
+current SR: 0.16666666666666666; current CR: 0.3333333333333333
+
+Reward=tensor([1.3194])
+Episode 6 ends in 197
+Time out
+current SR: 0.14285714285714285; current CR: 0.2857142857142857
+
+Reward=tensor([12.7325])
+Episode 7 ends in 197
+Time out
+current SR: 0.125; current CR: 0.25
+
+Reward=tensor([10.3371])
+Episode 8 ends in 197
+Time out
+current SR: 0.1111111111111111; current CR: 0.2222222222222222
+
+Reward=tensor([8.6142])
+Episode 9 ends in 197
+Time out
+current SR: 0.1; current CR: 0.2
+
+Reward=tensor([-13.9566])
+Episode 10 ends in 43
+Collision
+current SR: 0.09090909090909091; current CR: 0.2727272727272727
+
+Reward=tensor([7.8967])
+Episode 11 ends in 197
+Time out
+current SR: 0.08333333333333333; current CR: 0.25
+
+Reward=tensor([17.8027])
+Episode 12 ends in 197
+Time out
+current SR: 0.07692307692307693; current CR: 0.23076923076923078
+
+Reward=tensor([-5.4724])
+Episode 13 ends in 197
+Time out
+current SR: 0.07142857142857142; current CR: 0.21428571428571427
+
+Reward=tensor([-11.5066])
+Episode 14 ends in 197
+Time out
+current SR: 0.06666666666666667; current CR: 0.2
+
+Reward=tensor([0.1257])
+Episode 15 ends in 197
+Time out
+current SR: 0.0625; current CR: 0.1875
+
+Reward=tensor([-8.1340])
+Episode 16 ends in 37
+Collision
+current SR: 0.058823529411764705; current CR: 0.23529411764705882
+
+Reward=tensor([-10.8390])
+Episode 17 ends in 41
+Collision
+current SR: 0.05555555555555555; current CR: 0.2777777777777778
+
+Reward=tensor([9.9997])
+Episode 18 ends in 197
+Time out
+current SR: 0.05263157894736842; current CR: 0.2631578947368421
+
+Reward=tensor([7.3137])
+Episode 19 ends in 197
+Time out
+current SR: 0.05; current CR: 0.25
+
+Reward=tensor([-7.8211])
+Episode 20 ends in 30
+Collision
+current SR: 0.047619047619047616; current CR: 0.2857142857142857
+
+Reward=tensor([-11.1040])
+Episode 21 ends in 30
+Collision
+current SR: 0.045454545454545456; current CR: 0.3181818181818182
+
+Reward=tensor([27.8972])
+Episode 22 ends in 74
+Success
+current SR: 0.08695652173913043; current CR: 0.30434782608695654
+
+Reward=tensor([9.4845])
+Episode 23 ends in 197
+Time out
+current SR: 0.08333333333333333; current CR: 0.2916666666666667
+
+Reward=tensor([14.9281])
+Episode 24 ends in 197
+Time out
+current SR: 0.08; current CR: 0.28
+
+Reward=tensor([-15.5732])
+Episode 25 ends in 37
+Collision
+current SR: 0.07692307692307693; current CR: 0.3076923076923077
+
+Reward=tensor([31.8538])
+Episode 26 ends in 67
+Success
+current SR: 0.1111111111111111; current CR: 0.2962962962962963
+
+Reward=tensor([1.6431])
+Episode 27 ends in 197
+Time out
+current SR: 0.10714285714285714; current CR: 0.2857142857142857
+
+Reward=tensor([28.7064])
+Episode 28 ends in 148
+Success
+current SR: 0.13793103448275862; current CR: 0.27586206896551724
+
+Reward=tensor([5.7386])
+Episode 29 ends in 197
+Time out
+current SR: 0.13333333333333333; current CR: 0.26666666666666666
+
+Reward=tensor([10.4910])
+Episode 30 ends in 197
+Time out
+current SR: 0.12903225806451613; current CR: 0.25806451612903225
+
+Reward=tensor([29.8884])
+Episode 31 ends in 154
+Success
+current SR: 0.15625; current CR: 0.25
+
+Reward=tensor([8.0566])
+Episode 32 ends in 197
+Time out
+current SR: 0.15151515151515152; current CR: 0.24242424242424243
+
+Reward=tensor([14.6314])
+Episode 33 ends in 197
+Time out
+current SR: 0.14705882352941177; current CR: 0.23529411764705882
+
+Reward=tensor([6.9404])
+Episode 34 ends in 197
+Time out
+current SR: 0.14285714285714285; current CR: 0.22857142857142856
+
+Reward=tensor([-11.4568])
+Episode 35 ends in 42
+Collision
+current SR: 0.1388888888888889; current CR: 0.25
+
+Reward=tensor([-14.7768])
+Episode 36 ends in 36
+Collision
+current SR: 0.13513513513513514; current CR: 0.2702702702702703
+
+Reward=tensor([-10.6773])
+Episode 37 ends in 27
+Collision
+current SR: 0.13157894736842105; current CR: 0.2894736842105263
+
+Reward=tensor([-12.3834])
+Episode 38 ends in 29
+Collision
+current SR: 0.1282051282051282; current CR: 0.3076923076923077
+
+Reward=tensor([-8.0206])
+Episode 39 ends in 32
+Collision
+current SR: 0.125; current CR: 0.325
+
+Reward=tensor([10.4826])
+Episode 40 ends in 197
+Time out
+current SR: 0.12195121951219512; current CR: 0.3170731707317073
+
+Reward=tensor([11.7248])
+Episode 41 ends in 197
+Time out
+current SR: 0.11904761904761904; current CR: 0.30952380952380953
+
+Reward=tensor([32.1296])
+Episode 42 ends in 187
+Success
+current SR: 0.13953488372093023; current CR: 0.3023255813953488
+
+Reward=tensor([13.1065])
+Episode 43 ends in 197
+Time out
+current SR: 0.13636363636363635; current CR: 0.29545454545454547
+
+Reward=tensor([4.9531])
+Episode 44 ends in 197
+Time out
+current SR: 0.13333333333333333; current CR: 0.28888888888888886
+
+Reward=tensor([8.1337])
+Episode 45 ends in 197
+Time out
+current SR: 0.13043478260869565; current CR: 0.2826086956521739
+
+Reward=tensor([-11.5704])
+Episode 46 ends in 34
+Collision
+current SR: 0.1276595744680851; current CR: 0.2978723404255319
+
+Reward=tensor([-12.2006])
+Episode 47 ends in 30
+Collision
+current SR: 0.125; current CR: 0.3125
+
+Reward=tensor([4.0949])
+Episode 48 ends in 197
+Time out
+current SR: 0.12244897959183673; current CR: 0.30612244897959184
+
+Reward=tensor([3.0073])
+Episode 49 ends in 197
+Time out
+current SR: 0.12; current CR: 0.3
+
+Reward=tensor([-9.2069])
+Episode 50 ends in 33
+Collision
+current SR: 0.11764705882352941; current CR: 0.3137254901960784
+
+Reward=tensor([3.0125])
+Episode 51 ends in 197
+Time out
+current SR: 0.11538461538461539; current CR: 0.3076923076923077
+
+Reward=tensor([-15.3667])
+Episode 52 ends in 32
+Collision
+current SR: 0.11320754716981132; current CR: 0.32075471698113206
+
+Reward=tensor([15.9541])
+Episode 53 ends in 197
+Time out
+current SR: 0.1111111111111111; current CR: 0.3148148148148148
+
+Reward=tensor([9.5439])
+Episode 54 ends in 197
+Time out
+current SR: 0.10909090909090909; current CR: 0.3090909090909091
+
+Reward=tensor([-5.8903])
+Episode 55 ends in 197
+Time out
+current SR: 0.10714285714285714; current CR: 0.30357142857142855
+
+Reward=tensor([-16.9390])
+Episode 56 ends in 30
+Collision
+current SR: 0.10526315789473684; current CR: 0.3157894736842105
+
+Reward=tensor([2.9055])
+Episode 57 ends in 197
+Time out
+current SR: 0.10344827586206896; current CR: 0.3103448275862069
+
+Reward=tensor([-3.8594])
+Episode 58 ends in 197
+Time out
+current SR: 0.1016949152542373; current CR: 0.3050847457627119
+
+Reward=tensor([-16.4550])
+Episode 59 ends in 31
+Collision
+current SR: 0.1; current CR: 0.31666666666666665
+
+Reward=tensor([-6.5040])
+Episode 60 ends in 197
+Time out
+current SR: 0.09836065573770492; current CR: 0.3114754098360656
+
+Reward=tensor([27.1660])
+Episode 61 ends in 183
+Success
+current SR: 0.11290322580645161; current CR: 0.3064516129032258
+
+Reward=tensor([3.3518])
+Episode 62 ends in 197
+Time out
+current SR: 0.1111111111111111; current CR: 0.30158730158730157
+
+Reward=tensor([-6.8427])
+Episode 63 ends in 94
+Collision
+current SR: 0.109375; current CR: 0.3125
+
+Reward=tensor([9.4622])
+Episode 64 ends in 197
+Time out
+current SR: 0.1076923076923077; current CR: 0.3076923076923077
+
+Reward=tensor([-11.8823])
+Episode 65 ends in 34
+Collision
+current SR: 0.10606060606060606; current CR: 0.3181818181818182
+
+Reward=tensor([-6.3599])
+Episode 66 ends in 197
+Time out
+current SR: 0.1044776119402985; current CR: 0.31343283582089554
+
+Reward=tensor([-7.8960])
+Episode 67 ends in 30
+Collision
+current SR: 0.10294117647058823; current CR: 0.3235294117647059
+
+Reward=tensor([14.8338])
+Episode 68 ends in 197
+Time out
+current SR: 0.10144927536231885; current CR: 0.3188405797101449
+
+Reward=tensor([7.4026])
+Episode 69 ends in 197
+Time out
+current SR: 0.1; current CR: 0.3142857142857143
+
+Reward=tensor([-14.9178])
+Episode 70 ends in 31
+Collision
+current SR: 0.09859154929577464; current CR: 0.323943661971831
+
+Reward=tensor([16.3136])
+Episode 71 ends in 197
+Time out
+current SR: 0.09722222222222222; current CR: 0.3194444444444444
+
+Reward=tensor([-14.6340])
+Episode 72 ends in 37
+Collision
+current SR: 0.0958904109589041; current CR: 0.3287671232876712
+
+Reward=tensor([8.8085])
+Episode 73 ends in 197
+Time out
+current SR: 0.0945945945945946; current CR: 0.32432432432432434
+
+Reward=tensor([-0.1793])
+Episode 74 ends in 197
+Time out
+current SR: 0.09333333333333334; current CR: 0.32
+
+Reward=tensor([26.8765])
+Episode 75 ends in 75
+Success
+current SR: 0.10526315789473684; current CR: 0.3157894736842105
+
+Reward=tensor([15.2318])
+Episode 76 ends in 197
+Time out
+current SR: 0.1038961038961039; current CR: 0.3116883116883117
+
+Reward=tensor([-0.5225])
+Episode 77 ends in 197
+Time out
+current SR: 0.10256410256410256; current CR: 0.3076923076923077
+
+Reward=tensor([-2.5041])
+Episode 78 ends in 197
+Time out
+current SR: 0.10126582278481013; current CR: 0.3037974683544304
+
+Reward=tensor([-6.2431])
+Episode 79 ends in 34
+Collision
+current SR: 0.1; current CR: 0.3125
+
+Reward=tensor([27.5919])
+Episode 80 ends in 38
+Success
+current SR: 0.1111111111111111; current CR: 0.30864197530864196
+
+Reward=tensor([13.2026])
+Episode 81 ends in 197
+Time out
+current SR: 0.10975609756097561; current CR: 0.3048780487804878
+
+Reward=tensor([-12.8526])
+Episode 82 ends in 197
+Time out
+current SR: 0.10843373493975904; current CR: 0.30120481927710846
+
+Reward=tensor([8.6130])
+Episode 83 ends in 197
+Time out
+current SR: 0.10714285714285714; current CR: 0.2976190476190476
+
+Reward=tensor([-11.2708])
+Episode 84 ends in 30
+Collision
+current SR: 0.10588235294117647; current CR: 0.3058823529411765
+
+Reward=tensor([30.9044])
+Episode 85 ends in 46
+Success
+current SR: 0.11627906976744186; current CR: 0.3023255813953488
+
+Reward=tensor([-17.2663])
+Episode 86 ends in 27
+Collision
+current SR: 0.11494252873563218; current CR: 0.3103448275862069
+
+Reward=tensor([-7.1039])
+Episode 87 ends in 36
+Collision
+current SR: 0.11363636363636363; current CR: 0.3181818181818182
+
+Reward=tensor([10.5965])
+Episode 88 ends in 197
+Time out
+current SR: 0.11235955056179775; current CR: 0.3146067415730337
+
+Reward=tensor([29.5128])
+Episode 89 ends in 67
+Success
+current SR: 0.12222222222222222; current CR: 0.3111111111111111
+
+Reward=tensor([0.5022])
+Episode 90 ends in 197
+Time out
+current SR: 0.12087912087912088; current CR: 0.3076923076923077
+
+Reward=tensor([18.3315])
+Episode 91 ends in 197
+Time out
+current SR: 0.11956521739130435; current CR: 0.30434782608695654
+
+Reward=tensor([14.9929])
+Episode 92 ends in 197
+Time out
+current SR: 0.11827956989247312; current CR: 0.3010752688172043
+
+Reward=tensor([1.7807])
+Episode 93 ends in 197
+Time out
+current SR: 0.11702127659574468; current CR: 0.2978723404255319
+
+Reward=tensor([10.0806])
+Episode 94 ends in 197
+Time out
+current SR: 0.11578947368421053; current CR: 0.29473684210526313
+
+Reward=tensor([-6.6428])
+Episode 95 ends in 197
+Time out
+current SR: 0.11458333333333333; current CR: 0.2916666666666667
+
+Reward=tensor([-18.0560])
+Episode 96 ends in 32
+Collision
+current SR: 0.1134020618556701; current CR: 0.29896907216494845
+
+Reward=tensor([-10.6565])
+Episode 97 ends in 30
+Collision
+current SR: 0.11224489795918367; current CR: 0.30612244897959184
+
+Reward=tensor([-14.4822])
+Episode 98 ends in 32
+Collision
+current SR: 0.1111111111111111; current CR: 0.31313131313131315
+
+Reward=tensor([1.5474])
+Episode 99 ends in 197
+Time out
+current SR: 0.11; current CR: 0.31
+
+Reward=tensor([5.7992])
+Episode 100 ends in 197
+Time out
+current SR: 0.10891089108910891; current CR: 0.3069306930693069
+
+Reward=tensor([-11.9692])
+Episode 101 ends in 38
+Collision
+current SR: 0.10784313725490197; current CR: 0.3137254901960784
+
+Reward=tensor([-5.8799])
+Episode 102 ends in 197
+Time out
+current SR: 0.10679611650485436; current CR: 0.3106796116504854
+
+Reward=tensor([18.1080])
+Episode 103 ends in 197
+Time out
+current SR: 0.10576923076923077; current CR: 0.3076923076923077
+
+Reward=tensor([-10.8858])
+Episode 104 ends in 27
+Collision
+current SR: 0.10476190476190476; current CR: 0.3142857142857143
+
+Reward=tensor([2.9283])
+Episode 105 ends in 197
+Time out
+current SR: 0.10377358490566038; current CR: 0.3113207547169811
+
+Reward=tensor([4.0790])
+Episode 106 ends in 197
+Time out
+current SR: 0.102803738317757; current CR: 0.308411214953271
+
+Reward=tensor([4.5977])
+Episode 107 ends in 197
+Time out
+current SR: 0.10185185185185185; current CR: 0.3055555555555556
+
+Reward=tensor([29.4032])
+Episode 108 ends in 179
+Success
+current SR: 0.11009174311926606; current CR: 0.30275229357798167
+
+Reward=tensor([-10.7338])
+Episode 109 ends in 25
+Collision
+current SR: 0.10909090909090909; current CR: 0.3090909090909091
+
+Reward=tensor([13.0089])
+Episode 110 ends in 197
+Time out
+current SR: 0.10810810810810811; current CR: 0.3063063063063063
+
+Reward=tensor([-0.9665])
+Episode 111 ends in 197
+Time out
+current SR: 0.10714285714285714; current CR: 0.30357142857142855
+
+Reward=tensor([-7.3190])
+Episode 112 ends in 37
+Collision
+current SR: 0.10619469026548672; current CR: 0.30973451327433627
+
+Reward=tensor([16.5546])
+Episode 113 ends in 197
+Time out
+current SR: 0.10526315789473684; current CR: 0.30701754385964913
+
+Reward=tensor([-13.6417])
+Episode 114 ends in 15
+Collision
+current SR: 0.10434782608695652; current CR: 0.3130434782608696
+
+Reward=tensor([-13.7821])
+Episode 115 ends in 29
+Collision
+current SR: 0.10344827586206896; current CR: 0.31896551724137934
+
+Reward=tensor([8.0372])
+Episode 116 ends in 197
+Time out
+current SR: 0.10256410256410256; current CR: 0.3162393162393162
+
+Reward=tensor([15.3906])
+Episode 117 ends in 197
+Time out
+current SR: 0.1016949152542373; current CR: 0.3135593220338983
+
+Reward=tensor([10.1596])
+Episode 118 ends in 197
+Time out
+current SR: 0.10084033613445378; current CR: 0.31092436974789917
+
+Reward=tensor([12.7011])
+Episode 119 ends in 197
+Time out
+current SR: 0.1; current CR: 0.30833333333333335
+
+Reward=tensor([4.0133])
+Episode 120 ends in 197
+Time out
+current SR: 0.09917355371900827; current CR: 0.30578512396694213
+
+Reward=tensor([11.7079])
+Episode 121 ends in 197
+Time out
+current SR: 0.09836065573770492; current CR: 0.30327868852459017
+
+Reward=tensor([-13.4073])
+Episode 122 ends in 33
+Collision
+current SR: 0.0975609756097561; current CR: 0.3089430894308943
+
+Reward=tensor([34.9871])
+Episode 123 ends in 169
+Success
+current SR: 0.10483870967741936; current CR: 0.3064516129032258
+
+Reward=tensor([11.0188])
+Episode 124 ends in 197
+Time out
+current SR: 0.104; current CR: 0.304
+
+Reward=tensor([-14.0993])
+Episode 125 ends in 197
+Time out
+current SR: 0.10317460317460317; current CR: 0.30158730158730157
+
+Reward=tensor([22.5482])
+Episode 126 ends in 37
+Success
+current SR: 0.11023622047244094; current CR: 0.2992125984251969
+
+Reward=tensor([-0.9549])
+Episode 127 ends in 197
+Time out
+current SR: 0.109375; current CR: 0.296875
+
+Reward=tensor([-12.6158])
+Episode 128 ends in 32
+Collision
+current SR: 0.10852713178294573; current CR: 0.3023255813953488
+
+Reward=tensor([2.5967])
+Episode 129 ends in 197
+Time out
+current SR: 0.1076923076923077; current CR: 0.3
+
+Reward=tensor([29.7479])
+Episode 130 ends in 118
+Success
+current SR: 0.11450381679389313; current CR: 0.29770992366412213
+
+Reward=tensor([-6.9414])
+Episode 131 ends in 29
+Collision
+current SR: 0.11363636363636363; current CR: 0.30303030303030304
+
+Reward=tensor([17.7587])
+Episode 132 ends in 197
+Time out
+current SR: 0.11278195488721804; current CR: 0.3007518796992481
+
+Reward=tensor([10.2583])
+Episode 133 ends in 197
+Time out
+current SR: 0.11194029850746269; current CR: 0.29850746268656714
+
+Reward=tensor([-11.6846])
+Episode 134 ends in 32
+Collision
+current SR: 0.1111111111111111; current CR: 0.3037037037037037
+
+Reward=tensor([-6.3738])
+Episode 135 ends in 197
+Time out
+current SR: 0.11029411764705882; current CR: 0.3014705882352941
+
+Reward=tensor([-9.5843])
+Episode 136 ends in 28
+Collision
+current SR: 0.10948905109489052; current CR: 0.30656934306569344
+
+Reward=tensor([-9.2005])
+Episode 137 ends in 157
+Collision
+current SR: 0.10869565217391304; current CR: 0.3115942028985507
+
+Reward=tensor([-2.1448])
+Episode 138 ends in 197
+Time out
+current SR: 0.1079136690647482; current CR: 0.30935251798561153
+
+Reward=tensor([8.1188])
+Episode 139 ends in 197
+Time out
+current SR: 0.10714285714285714; current CR: 0.30714285714285716
+
+Reward=tensor([14.3235])
+Episode 140 ends in 197
+Time out
+current SR: 0.10638297872340426; current CR: 0.3049645390070922
+
+Reward=tensor([16.7682])
+Episode 141 ends in 197
+Time out
+current SR: 0.1056338028169014; current CR: 0.3028169014084507
+
+Reward=tensor([5.1532])
+Episode 142 ends in 197
+Time out
+current SR: 0.1048951048951049; current CR: 0.3006993006993007
+
+Reward=tensor([9.9205])
+Episode 143 ends in 197
+Time out
+current SR: 0.10416666666666667; current CR: 0.2986111111111111
+
+Reward=tensor([11.2438])
+Episode 144 ends in 197
+Time out
+current SR: 0.10344827586206896; current CR: 0.296551724137931
+
+Reward=tensor([17.1694])
+Episode 145 ends in 197
+Time out
+current SR: 0.10273972602739725; current CR: 0.2945205479452055
+
+Reward=tensor([-10.5498])
+Episode 146 ends in 197
+Time out
+current SR: 0.10204081632653061; current CR: 0.2925170068027211
+
+Reward=tensor([16.1009])
+Episode 147 ends in 197
+Time out
+current SR: 0.10135135135135136; current CR: 0.2905405405405405
+
+Reward=tensor([11.8680])
+Episode 148 ends in 197
+Time out
+current SR: 0.10067114093959731; current CR: 0.28859060402684567
+
+Reward=tensor([29.7755])
+Episode 149 ends in 178
+Success
+current SR: 0.10666666666666667; current CR: 0.2866666666666667
+
+Reward=tensor([4.4732])
+Episode 150 ends in 197
+Time out
+current SR: 0.10596026490066225; current CR: 0.2847682119205298
+
+Reward=tensor([26.6509])
+Episode 151 ends in 147
+Success
+current SR: 0.1118421052631579; current CR: 0.28289473684210525
+
+Reward=tensor([10.4855])
+Episode 152 ends in 197
+Time out
+current SR: 0.1111111111111111; current CR: 0.28104575163398693
+
+Reward=tensor([-9.8199])
+Episode 153 ends in 197
+Time out
+current SR: 0.11038961038961038; current CR: 0.2792207792207792
+
+Reward=tensor([-4.1832])
+Episode 154 ends in 197
+Time out
+current SR: 0.10967741935483871; current CR: 0.27741935483870966
+
+Reward=tensor([32.0857])
+Episode 155 ends in 100
+Success
+current SR: 0.11538461538461539; current CR: 0.27564102564102566
+
+Reward=tensor([30.3067])
+Episode 156 ends in 87
+Success
+current SR: 0.12101910828025478; current CR: 0.27388535031847133
+
+Reward=tensor([-0.4369])
+Episode 157 ends in 197
+Time out
+current SR: 0.12025316455696203; current CR: 0.2721518987341772
+
+Reward=tensor([19.2742])
+Episode 158 ends in 197
+Time out
+current SR: 0.11949685534591195; current CR: 0.27044025157232704
+
+Reward=tensor([7.3883])
+Episode 159 ends in 197
+Time out
+current SR: 0.11875; current CR: 0.26875
+
+Reward=tensor([15.3194])
+Episode 160 ends in 197
+Time out
+current SR: 0.11801242236024845; current CR: 0.2670807453416149
+
+Reward=tensor([28.6735])
+Episode 161 ends in 139
+Success
+current SR: 0.12345679012345678; current CR: 0.2654320987654321
+
+Reward=tensor([28.4445])
+Episode 162 ends in 183
+Success
+current SR: 0.12883435582822086; current CR: 0.26380368098159507
+
+Reward=tensor([-5.8637])
+Episode 163 ends in 35
+Collision
+current SR: 0.12804878048780488; current CR: 0.2682926829268293
+
+Reward=tensor([-4.7247])
+Episode 164 ends in 197
+Time out
+current SR: 0.12727272727272726; current CR: 0.26666666666666666
+
+Reward=tensor([-2.6922])
+Episode 165 ends in 197
+Time out
+current SR: 0.12650602409638553; current CR: 0.26506024096385544
+
+Reward=tensor([-10.6402])
+Episode 166 ends in 197
+Time out
+current SR: 0.12574850299401197; current CR: 0.2634730538922156
+
+Reward=tensor([11.0293])
+Episode 167 ends in 197
+Time out
+current SR: 0.125; current CR: 0.2619047619047619
+
+Reward=tensor([26.5961])
+Episode 168 ends in 154
+Success
+current SR: 0.1301775147928994; current CR: 0.2603550295857988
+
+Reward=tensor([20.2341])
+Episode 169 ends in 197
+Time out
+current SR: 0.12941176470588237; current CR: 0.25882352941176473
+
+Reward=tensor([18.7516])
+Episode 170 ends in 197
+Time out
+current SR: 0.1286549707602339; current CR: 0.2573099415204678
+
+Reward=tensor([-16.9360])
+Episode 171 ends in 28
+Collision
+current SR: 0.12790697674418605; current CR: 0.2616279069767442
+
+Reward=tensor([-14.7623])
+Episode 172 ends in 29
+Collision
+current SR: 0.12716763005780346; current CR: 0.2658959537572254
+
+Reward=tensor([-7.8231])
+Episode 173 ends in 197
+Time out
+current SR: 0.12643678160919541; current CR: 0.26436781609195403
+
+Reward=tensor([12.8963])
+Episode 174 ends in 197
+Time out
+current SR: 0.12571428571428572; current CR: 0.26285714285714284
+
+Reward=tensor([3.3874])
+Episode 175 ends in 197
+Time out
+current SR: 0.125; current CR: 0.26136363636363635
+
+Reward=tensor([-4.3723])
+Episode 176 ends in 197
+Time out
+current SR: 0.12429378531073447; current CR: 0.2598870056497175
+
+Reward=tensor([-8.1387])
+Episode 177 ends in 30
+Collision
+current SR: 0.12359550561797752; current CR: 0.2640449438202247
+
+Reward=tensor([-11.3839])
+Episode 178 ends in 30
+Collision
+current SR: 0.12290502793296089; current CR: 0.2681564245810056
+
+Reward=tensor([-13.5737])
+Episode 179 ends in 33
+Collision
+current SR: 0.12222222222222222; current CR: 0.2722222222222222
+
+Reward=tensor([14.1914])
+Episode 180 ends in 197
+Time out
+current SR: 0.12154696132596685; current CR: 0.27071823204419887
+
+Reward=tensor([8.4597])
+Episode 181 ends in 197
+Time out
+current SR: 0.12087912087912088; current CR: 0.2692307692307692
+
+Reward=tensor([-11.9132])
+Episode 182 ends in 39
+Collision
+current SR: 0.12021857923497267; current CR: 0.273224043715847
+
+Reward=tensor([-9.2862])
+Episode 183 ends in 29
+Collision
+current SR: 0.11956521739130435; current CR: 0.27717391304347827
+
+Reward=tensor([7.8521])
+Episode 184 ends in 197
+Time out
+current SR: 0.11891891891891893; current CR: 0.2756756756756757
+
+Reward=tensor([-9.6012])
+Episode 185 ends in 33
+Collision
+current SR: 0.11827956989247312; current CR: 0.27956989247311825
+
+Reward=tensor([28.5166])
+Episode 186 ends in 45
+Success
+current SR: 0.12299465240641712; current CR: 0.27807486631016043
+
+Reward=tensor([1.9685])
+Episode 187 ends in 197
+Time out
+current SR: 0.12234042553191489; current CR: 0.2765957446808511
+
+Reward=tensor([-4.8107])
+Episode 188 ends in 197
+Time out
+current SR: 0.12169312169312169; current CR: 0.2751322751322751
+
+Reward=tensor([6.5067])
+Episode 189 ends in 197
+Time out
+current SR: 0.12105263157894737; current CR: 0.2736842105263158
+
+Reward=tensor([28.5439])
+Episode 190 ends in 63
+Success
+current SR: 0.1256544502617801; current CR: 0.27225130890052357
+
+Reward=tensor([-4.4183])
+Episode 191 ends in 197
+Time out
+current SR: 0.125; current CR: 0.2708333333333333
+
+Reward=tensor([4.2288])
+Episode 192 ends in 197
+Time out
+current SR: 0.12435233160621761; current CR: 0.2694300518134715
+
+Reward=tensor([-15.0024])
+Episode 193 ends in 39
+Collision
+current SR: 0.12371134020618557; current CR: 0.27319587628865977
+
+Reward=tensor([-16.2496])
+Episode 194 ends in 22
+Collision
+current SR: 0.12307692307692308; current CR: 0.27692307692307694
+
+Reward=tensor([32.1817])
+Episode 195 ends in 49
+Success
+current SR: 0.12755102040816327; current CR: 0.2755102040816326
+
+Reward=tensor([30.4024])
+Episode 196 ends in 169
+Success
+current SR: 0.1319796954314721; current CR: 0.27411167512690354
+
+Reward=tensor([-16.9555])
+Episode 197 ends in 35
+Collision
+current SR: 0.13131313131313133; current CR: 0.2777777777777778
+
+Reward=tensor([4.6274])
+Episode 198 ends in 197
+Time out
+current SR: 0.1306532663316583; current CR: 0.27638190954773867
+
+Reward=tensor([-3.1851])
+Episode 199 ends in 197
+Time out
+current SR: 0.13; current CR: 0.275
+
+Reward=tensor([9.3518])
+Episode 200 ends in 197
+Time out
+current SR: 0.12935323383084577; current CR: 0.2736318407960199
+
+Reward=tensor([0.5304])
+Episode 201 ends in 197
+Time out
+current SR: 0.12871287128712872; current CR: 0.2722772277227723
+
+Reward=tensor([3.1686])
+Episode 202 ends in 197
+Time out
+current SR: 0.12807881773399016; current CR: 0.270935960591133
+
+Reward=tensor([1.5539])
+Episode 203 ends in 197
+Time out
+current SR: 0.12745098039215685; current CR: 0.2696078431372549
+
+Reward=tensor([-11.8571])
+Episode 204 ends in 33
+Collision
+current SR: 0.12682926829268293; current CR: 0.2731707317073171
+
+Reward=tensor([-11.7218])
+Episode 205 ends in 34
+Collision
+current SR: 0.1262135922330097; current CR: 0.2766990291262136
+
+Reward=tensor([29.5940])
+Episode 206 ends in 122
+Success
+current SR: 0.13043478260869565; current CR: 0.2753623188405797
+
+Reward=tensor([18.6707])
+Episode 207 ends in 197
+Time out
+current SR: 0.12980769230769232; current CR: 0.27403846153846156
+
+Reward=tensor([13.1438])
+Episode 208 ends in 197
+Time out
+current SR: 0.1291866028708134; current CR: 0.2727272727272727
+
+Reward=tensor([7.2064])
+Episode 209 ends in 197
+Time out
+current SR: 0.12857142857142856; current CR: 0.2714285714285714
+
+Reward=tensor([-9.2007])
+Episode 210 ends in 30
+Collision
+current SR: 0.12796208530805686; current CR: 0.27488151658767773
+
+Reward=tensor([2.8442])
+Episode 211 ends in 197
+Time out
+current SR: 0.12735849056603774; current CR: 0.27358490566037735
+
+Reward=tensor([16.1281])
+Episode 212 ends in 197
+Time out
+current SR: 0.1267605633802817; current CR: 0.27230046948356806
+
+Reward=tensor([12.2752])
+Episode 213 ends in 197
+Time out
+current SR: 0.1261682242990654; current CR: 0.27102803738317754
+
+Reward=tensor([17.0250])
+Episode 214 ends in 197
+Time out
+current SR: 0.12558139534883722; current CR: 0.26976744186046514
+
+Reward=tensor([-8.5099])
+Episode 215 ends in 32
+Collision
+current SR: 0.125; current CR: 0.27314814814814814
+
+Reward=tensor([25.4358])
+Episode 216 ends in 157
+Success
+current SR: 0.12903225806451613; current CR: 0.271889400921659
+
+Reward=tensor([11.0137])
+Episode 217 ends in 197
+Time out
+current SR: 0.12844036697247707; current CR: 0.2706422018348624
+
+Reward=tensor([-3.0516])
+Episode 218 ends in 197
+Time out
+current SR: 0.1278538812785388; current CR: 0.2694063926940639
+
+Reward=tensor([31.0244])
+Episode 219 ends in 71
+Success
+current SR: 0.1318181818181818; current CR: 0.2681818181818182
+
+Reward=tensor([11.3272])
+Episode 220 ends in 197
+Time out
+current SR: 0.13122171945701358; current CR: 0.2669683257918552
+
+Reward=tensor([1.1117])
+Episode 221 ends in 197
+Time out
+current SR: 0.13063063063063063; current CR: 0.26576576576576577
+
+Reward=tensor([4.4834])
+Episode 222 ends in 197
+Time out
+current SR: 0.13004484304932734; current CR: 0.2645739910313901
+
+Reward=tensor([4.7159])
+Episode 223 ends in 197
+Time out
+current SR: 0.12946428571428573; current CR: 0.26339285714285715
+
+Reward=tensor([11.9120])
+Episode 224 ends in 197
+Time out
+current SR: 0.1288888888888889; current CR: 0.26222222222222225
+
+Reward=tensor([12.2898])
+Episode 225 ends in 197
+Time out
+current SR: 0.12831858407079647; current CR: 0.2610619469026549
+
+Reward=tensor([5.6880])
+Episode 226 ends in 197
+Time out
+current SR: 0.1277533039647577; current CR: 0.2599118942731278
+
+Reward=tensor([-2.2220])
+Episode 227 ends in 197
+Time out
+current SR: 0.12719298245614036; current CR: 0.25877192982456143
+
+Reward=tensor([21.7354])
+Episode 228 ends in 197
+Time out
+current SR: 0.12663755458515283; current CR: 0.2576419213973799
+
+Reward=tensor([26.8245])
+Episode 229 ends in 69
+Success
+current SR: 0.13043478260869565; current CR: 0.2565217391304348
+
+Reward=tensor([17.4975])
+Episode 230 ends in 197
+Time out
+current SR: 0.12987012987012986; current CR: 0.2554112554112554
+
+Reward=tensor([6.4064])
+Episode 231 ends in 197
+Time out
+current SR: 0.12931034482758622; current CR: 0.2543103448275862
+
+Reward=tensor([21.0097])
+Episode 232 ends in 197
+Time out
+current SR: 0.12875536480686695; current CR: 0.2532188841201717
+
+Reward=tensor([-0.9270])
+Episode 233 ends in 197
+Time out
+current SR: 0.1282051282051282; current CR: 0.25213675213675213
+
+Reward=tensor([-10.2973])
+Episode 234 ends in 32
+Collision
+current SR: 0.1276595744680851; current CR: 0.2553191489361702
+
+Reward=tensor([-11.0646])
+Episode 235 ends in 35
+Collision
+current SR: 0.1271186440677966; current CR: 0.2584745762711864
+
+Reward=tensor([-3.7635])
+Episode 236 ends in 197
+Time out
+current SR: 0.12658227848101267; current CR: 0.25738396624472576
+
+Reward=tensor([-15.7331])
+Episode 237 ends in 31
+Collision
+current SR: 0.12605042016806722; current CR: 0.2605042016806723
+
+Reward=tensor([8.1381])
+Episode 238 ends in 197
+Time out
+current SR: 0.12552301255230125; current CR: 0.2594142259414226
+
+Reward=tensor([-14.2403])
+Episode 239 ends in 32
+Collision
+current SR: 0.125; current CR: 0.2625
+
+Reward=tensor([-2.6763])
+Episode 240 ends in 197
+Time out
+current SR: 0.12448132780082988; current CR: 0.26141078838174275
+
+Reward=tensor([5.3913])
+Episode 241 ends in 197
+Time out
+current SR: 0.12396694214876033; current CR: 0.2603305785123967
+
+Reward=tensor([9.9221])
+Episode 242 ends in 197
+Time out
+current SR: 0.12345679012345678; current CR: 0.25925925925925924
+
+Reward=tensor([9.5325])
+Episode 243 ends in 197
+Time out
+current SR: 0.12295081967213115; current CR: 0.2581967213114754
+
+Reward=tensor([7.5764])
+Episode 244 ends in 197
+Time out
+current SR: 0.12244897959183673; current CR: 0.2571428571428571
+
+Reward=tensor([27.4872])
+Episode 245 ends in 112
+Success
+current SR: 0.12601626016260162; current CR: 0.25609756097560976
+
+Reward=tensor([32.8880])
+Episode 246 ends in 184
+Success
+current SR: 0.12955465587044535; current CR: 0.2550607287449393
+
+Reward=tensor([-5.0028])
+Episode 247 ends in 197
+Time out
+current SR: 0.12903225806451613; current CR: 0.2540322580645161
+
+Reward=tensor([-16.9578])
+Episode 248 ends in 32
+Collision
+current SR: 0.1285140562248996; current CR: 0.2570281124497992
+
+Reward=tensor([-12.6049])
+Episode 249 ends in 34
+Collision
+current SR: 0.128; current CR: 0.26
+2026-11-22 16:15:19, INFO: Testing success rate: 0.1280, collision rate: 0.2600, timeout rate: 0.6120, nav time: 29.0000, path length: 33.4184, average intrusion ratio: 3.8443%, average minimal distance during intrusions: 0.4231
+2026-11-22 16:15:19, INFO: Collision cases: 0 5 10 16 17 20 21 25 35 36 37 38 39 46 47 50 52 56 59 63 65 67 70 72 79 84 86 87 96 97 98 101 104 109 112 114 115 122 128 131 134 136 137 163 171 172 177 178 179 182 183 185 193 194 197 204 205 210 215 234 235 237 239 248 249
+2026-11-22 16:15:19, INFO: Timeout cases: 1 2 3 6 7 8 9 11 12 13 14 15 18 19 23 24 27 29 30 32 33 34 40 41 43 44 45 48 49 51 53 54 55 57 58 60 62 64 66 68 69 71 73 74 76 77 78 81 82 83 88 90 91 92 93 94 95 99 100 102 103 105 106 107 110 111 113 116 117 118 119 120 121 124 125 127 129 132 133 135 138 139 140 141 142 143 144 145 146 147 148 150 152 153 154 157 158 159 160 164 165 166 167 169 170 173 174 175 176 180 181 184 187 188 189 191 192 198 199 200 201 202 203 207 208 209 211 212 213 214 217 218 220 221 222 223 224 225 226 227 228 230 231 232 233 236 238 240 241 242 243 244 247
