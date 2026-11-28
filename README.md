@@ -1,11 +1,16 @@
 # Crowd-size robustness of GenSafeNav: a reproduction and small extension
 
-This repository reproduces the in-distribution results of a published crowd-navigation paper and tests how its released policies behave when the crowd is smaller or larger than the one they were trained on.
+This repository reproduces the in-distribution results of a published crowd-navigation paper and tests how its released policies behave when (1) the crowd is smaller or larger than in training, and (2) the robot's sensing of people is imperfect.
 
-**This is a reproduction and a small evaluation study, not a new method.** All credit for the method, code and pretrained models goes to the authors. This repo contains no code or weights from the original project, only my evaluation logs, results, and the script that summarises them.
+**This is a reproduction and a small evaluation study, not a new method.** All credit for the method, code and pretrained models goes to the authors. This repo contains no code or weights copied from the original project, only my evaluation logs, results and scripts.
 
 - Paper: *Towards Generalizable Safety in Crowd Navigation via Conformal Uncertainty Handling* (Yao, Zhang, Xia, Roy-Chowdhury, Li), CoRL 2025 ([arXiv:2508.05634](https://arxiv.org/abs/2508.05634))
 - Original code: https://github.com/tasl-lab/GenSafeNav
+
+## Sensing-error study (new)
+Missed detections, position noise and delay, with and without a Kalman filter; 96 runs, 24,000 episodes. With 10 cm of position noise, the success rate of "Ours" fell from 96.7% to 51.1%; a Kalman filter with idealised data association recovered it to 76.9%. Simulation only. Full results, code and limitations: [`sensing/`](sensing/README.md).
+
+![Success rate against sensing error](sensing/results/success_vs_error.png)
 
 ## What I did
 1. Set up the authors' code on my own machine (WSL2 Ubuntu 22.04, RTX 3050 4 GB, PyTorch 2.3.1 + CUDA 12.1) and built the ORCA dependency (Python-RVO2).
@@ -40,7 +45,9 @@ Collision rate at 30 pedestrians: Ours 9.2%, CrowdNav++ 28.0%, ORCA 54.0%.
 All three policies degrade as the crowd grows, but the uncertainty-aware policy degrades more slowly (success drops 9.2 points from 10 to 30 pedestrians, versus 25.2 for CrowdNav++ and 54.4 for ORCA). Collision-count differences between Ours and CrowdNav++ are statistically significant at 20 and 30 pedestrians (Fisher exact test, p < 0.0001) and borderline at 10 (p ~ 0.04). Raw numbers: `results/summary.csv`.
 
 ## Limitations
-- One checkpoint per method and one random seed, 250 episodes per cell. Results describe these specific released policies, not the methods in general.
+- One checkpoint per method and one scenario seed, 250 episodes per cell. Results describe these specific released policies, not the methods in general.
+- The seeds were not the same across methods: the saved settings use 42 for Ours and 425 for CrowdNav++, ORCA and Social Force, so they were evaluated on different scenarios.
+- ORCA and Social Force are given the simulator's true current and future pedestrian positions in this code, while the learned policies are not. Their comparison with the learned policies is therefore not like for like.
 - Ours and CrowdNav++ were trained separately, so part of the gap may come from training randomness and not only from the uncertainty input. The paper's own ablations address that more cleanly; I did not run them.
 - Crowd size is not one of the paper's own out-of-distribution tests, and changing it also changes crowd congestion, not just the count.
 - Simulation only. No real-robot experiments.
